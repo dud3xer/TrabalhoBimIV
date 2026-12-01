@@ -25,6 +25,11 @@ body{
   flex-direction: column;
   gap: 6px;
   color: #2a2208;
+  transition: transform 0.3s ease;
+}
+
+.card:hover{
+  transform: translate(0px, -10px) scale(1.05);
 }
 
 .card2{
@@ -39,6 +44,11 @@ body{
   flex-direction: column;
   gap: 6px;
   color: #2a2208;
+  transition: transform 0.3s ease;
+}
+
+.card2:hover{
+  transform: translate(0px, -10px) scale(1.05);
 }
 
 .card3{
@@ -53,6 +63,11 @@ body{
   flex-direction: column;
   gap: 6px;
   color: #2a2208;
+  transition: transform 0.3s ease;
+}
+
+.card3:hover{
+  transform: translate(0px, -10px) scale(1.05);
 }
 
 .card4{
@@ -67,6 +82,11 @@ body{
   flex-direction: column;
   gap: 6px;
   color: #2a2208;
+  transition: transform 0.3s ease;
+}
+
+.card4:hover{
+  transform: translate(0px, -10px) scale(1.05);
 }
 
 .card5{
@@ -81,6 +101,11 @@ body{
   flex-direction: column;
   gap: 6px;
   color: #2a2208;
+  transition: transform 0.3s ease;
+}
+
+.card5:hover{
+  transform: translate(0px, -10px) scale(1.05);
 }
 
 .cabecalho{
